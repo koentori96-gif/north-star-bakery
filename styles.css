@@ -65,3 +65,18 @@ footer {
   font-size: 0.9rem;
   color: #6b5b4f;
 }
+/* Responsive Mobile Layout */
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
