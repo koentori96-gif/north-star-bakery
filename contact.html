@@ -4,10 +4,11 @@
   <meta charset="UTF-8"> 
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
   <title>North Star Bakery | Contact &amp; Pre-Orders</title> 
+  <link rel="stylesheet" href="styles.css">
 </head> 
 <body> 
   <header> 
-    <img src="bakery-logo.png" alt="North Star Bakery logo featuring a golden wheat stalk and star" width="150"> 
+    <img src="bakery-logo_c.png" alt="North Star Bakery logo featuring a golden wheat stalk and star" width="150"> 
     <h1>Contact &amp; Pre-Orders</h1> 
     <p>Reserve fresh baked goods for pickup or ask us a question about your upcoming event.</p> 
     <nav aria-label="Primary Navigation"> 
@@ -16,13 +17,15 @@
         <li><a href="products.html">Products</a></li> 
         <li><a href="about.html">About</a></li> 
         <li><a href="contact.html">Contact</a></li> 
+      </ul>
     </nav> 
   </header> 
  
   <main> 
     <section> 
       <h2>Location &amp; Hours of Operation</h2> 
-      <p><strong>Bakery Address:</strong> 412 Maple Street, Northside District</p>       <p><strong>Phone:</strong> (555) 234-5678</p> 
+      <p><strong>Bakery Address:</strong> 412 Maple Street, Northside District</p>
+      <p><strong>Phone:</strong> (555) 234-5678</p> 
       <ul> 
         <li><strong>Tuesday – Friday:</strong> 6:30 AM – 6:00 PM</li> 
         <li><strong>Saturday:</strong> 7:00 AM – 6:00 PM</li> 
@@ -40,15 +43,18 @@
           <legend>Customer &amp; Request Details</legend> 
  
           <p> 
-            <label for="customer-name">Full Name (Required):</label><br>             <input type="text" id="customer-name" name="customer_name" required minlength="2" placeholder="Jane Doe"> 
+            <label for="customer-name">Full Name (Required):</label><br>
+            <input type="text" id="customer-name" name="customer_name" required minlength="2" placeholder="Jane Doe"> 
           </p> 
  
           <p> 
-            <label for="customer-email">Email Address (Required):</label><br>             <input type="email" id="customer-email" name="customer_email" required placeholder="jane@example.com"> 
+            <label for="customer-email">Email Address (Required):</label><br>
+            <input type="email" id="customer-email" name="customer_email" required placeholder="jane@example.com"> 
           </p> 
  
           <p> 
-            <label for="pickup-date">Preferred Pickup Date (Required):</label><br>             <input type="date" id="pickup-date" name="pickup_date" required> 
+            <label for="pickup-date">Preferred Pickup Date (Required):</label><br>
+            <input type="date" id="pickup-date" name="pickup_date" required> 
           </p> 
  
           <p> 
@@ -58,6 +64,7 @@
               <option value="pre-order">Bread or Pastry Pre-Order</option> 
               <option value="custom-cake">Custom Cake / Event Inquiry</option> 
               <option value="general-question">General Question</option> 
+            </select>
           </p> 
  
           <p> 
@@ -66,7 +73,8 @@
           </p> 
  
           <p> 
-            <label for="allergy-notes">Allergy Notes (If applicable):</label><br>             <textarea id="allergy-notes" name="allergy_notes" rows="3" cols="45" placeholder="Please list any food allergies or dietary restrictions (e.g., tree nuts, dairy, sesame)."></textarea> 
+            <label for="allergy-notes">Allergy Notes (If applicable):</label><br>
+            <textarea id="allergy-notes" name="allergy_notes" rows="3" cols="45" placeholder="Please list any food allergies or dietary restrictions (e.g., tree nuts, dairy, sesame)."></textarea> 
           </p> 
  
           <p> 
@@ -81,4 +89,4 @@
     <p>&copy; 2026 North Star Bakery. Handmade with care in our neighborhood.</p> 
   </footer> 
 </body> 
-</html> 
+</html>
