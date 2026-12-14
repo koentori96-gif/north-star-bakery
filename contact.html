@@ -38,23 +38,26 @@
       <h2>Pre-Order &amp; General Inquiry Form</h2> 
       <p>Please submit pre-orders at least 48 hours prior to your requested pickup date. We will confirm your order by email.</p> 
        
-      <form action="#" method="post"> 
+      <form id="preorder-form" action="#" method="post" novalidate> 
         <fieldset> 
           <legend>Customer &amp; Request Details</legend> 
  
           <p> 
             <label for="customer-name">Full Name (Required):</label><br>
-            <input type="text" id="customer-name" name="customer_name" required minlength="2" placeholder="Jane Doe"> 
+            <input type="text" id="customer-name" name="customer_name" required minlength="2" placeholder="Jane Doe">
+            <span id="name-error" class="error-message"></span>
           </p> 
  
           <p> 
             <label for="customer-email">Email Address (Required):</label><br>
-            <input type="email" id="customer-email" name="customer_email" required placeholder="jane@example.com"> 
+            <input type="email" id="customer-email" name="customer_email" required placeholder="jane@example.com">
+            <span id="email-error" class="error-message"></span>
           </p> 
  
           <p> 
             <label for="pickup-date">Preferred Pickup Date (Required):</label><br>
-            <input type="date" id="pickup-date" name="pickup_date" required> 
+            <input type="date" id="pickup-date" name="pickup_date" required>
+            <span id="date-error" class="error-message"></span>
           </p> 
  
           <p> 
@@ -65,11 +68,13 @@
               <option value="custom-cake">Custom Cake / Event Inquiry</option> 
               <option value="general-question">General Question</option> 
             </select>
+            <span id="type-error" class="error-message"></span>
           </p> 
  
           <p> 
             <label for="item-details">Item Details &amp; Quantities (Required):</label><br> 
-            <textarea id="item-details" name="item_details" rows="5" cols="45" required minlength="10" placeholder="List the breads, pastries, cake flavors, or questions you have..."></textarea> 
+            <textarea id="item-details" name="item_details" rows="5" cols="45" required minlength="10" placeholder="List the breads, pastries, cake flavors, or questions you have..."></textarea>
+            <span id="details-error" class="error-message"></span>
           </p> 
  
           <p> 
@@ -79,7 +84,9 @@
  
           <p> 
             <button type="submit">Submit Request</button> 
-          </p> 
+          </p>
+
+          <p id="form-feedback" class="success-message"></p>
         </fieldset> 
       </form> 
     </section> 
@@ -88,5 +95,7 @@
   <footer> 
     <p>&copy; 2026 North Star Bakery. Handmade with care in our neighborhood.</p> 
   </footer> 
+
+  <script src="script.js"></script>
 </body> 
 </html>
