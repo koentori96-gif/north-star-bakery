@@ -80,3 +80,83 @@ footer {
     font-size: 1.6rem;
   }
 }
+/* Interactive Menu & Pre-Order Pickup Box */
+.preorder-box {
+  background-color: #f7efe5;
+  border: 2px solid #d4a373;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 25px 0;
+}
+
+.menu-card {
+  background-color: #ffffff;
+  border: 1px solid #d4a373;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.menu-card h3 {
+  margin-top: 0;
+}
+
+button {
+  background-color: #8c4a27;
+  color: #fdf8f2;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.95rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+button:hover,
+button.saved-btn {
+  background-color: #5c3a21;
+}
+
+select,
+input[type="text"],
+input[type="email"],
+input[type="date"],
+textarea {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1rem;
+  color: #3b2f2f;
+  background-color: #ffffff;
+  border: 1px solid #d4a373;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-top: 4px;
+  max-width: 100%;
+}
+
+fieldset {
+  border: 2px solid #d4a373;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #f7efe5;
+}
+
+legend {
+  color: #5c3a21;
+  font-weight: bold;
+  padding: 0 8px;
+}
+
+.error-message {
+  display: block;
+  color: #a62626;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.success-message {
+  color: #2e5a27;
+  font-weight: bold;
+  margin-top: 12px;
+}
